@@ -309,6 +309,17 @@ native review: have them proofread before the 1.0 listing. They use Safari's own
 
 **Novidades (primeira versão)**: `Primeira versão.`
 
+### What's New, version 0.4.0
+
+| Language | Text |
+|---|---|
+| English | `New fallback engine: Ibou.` |
+| French | `Nouveau moteur de secours : Ibou.` |
+| German | `Neue Ersatz-Suchmaschine: Ibou.` |
+| Spanish | `Nuevo buscador de respaldo: Ibou.` |
+| Italian | `Nuovo motore di riserva: Ibou.` |
+| Portuguese (Brazil) | `Novo buscador reserva: Ibou.` |
+
 ### What's New, version 0.3.0
 
 | Language | Text |
