@@ -51,6 +51,7 @@ test("extractPublicQuery recognises the configured public engine only", () => {
   // Fallback engines whose query parameter is not q.
   assert.equal(extractPublicQuery(configured({ publicEngineId: "yahoo" }), "https://search.yahoo.com/search?p=chat"), "chat");
   assert.equal(extractPublicQuery(configured({ publicEngineId: "swisscows" }), "https://swisscows.com/web?query=chat"), "chat");
+  assert.equal(extractPublicQuery(configured({ publicEngineId: "ibou" }), "https://www.ibou.com/recherche?q=chat"), "chat");
 });
 
 test("extractInterceptedQuery matches what the redirect rules match", () => {

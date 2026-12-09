@@ -61,6 +61,7 @@
   "engine_mojeek": { "message": "Mojeek" },
   "engine_swisscows": { "message": "Swisscows" },
   "engine_kagi": { "message": "Kagi" },
+  "engine_ibou": { "message": "Ibou" },
   "engine_custom": { "message": "Eigene…" },
 
   "unit_seconds": { "message": "$N$ s", "placeholders": { "n": { "content": "$1" } } },

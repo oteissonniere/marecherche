@@ -9,7 +9,7 @@ Ma recherche is a Safari Web Extension for iPhone (iOS), iPad (iPadOS) and Mac (
 It sends your address-bar searches to the engine of your choice. It is built for a
 **self-hosted, private engine** such as a [SearXNG](https://github.com/searxng/searxng)
 instance on your home network, and backs it with a **mainstream fallback** (Qwant,
-DuckDuckGo, Brave, Startpage, Mojeek, Swisscows, Kagi, Google, Bing, Yahoo, Ecosia, or any URL
+DuckDuckGo, Brave, Startpage, Mojeek, Swisscows, Ibou, Kagi, Google, Bing, Yahoo, Ecosia, or any URL
 you provide). Kagi is a paid engine: it only answers while you are signed in to it in Safari.
 
 **[Download Ma recherche on the App Store](https://apps.apple.com/app/ma-recherche/id6817923708)**

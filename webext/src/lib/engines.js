@@ -45,6 +45,7 @@ export const PUBLIC_ENGINES = Object.freeze({
   startpage:  { id: "startpage",  nameKey: "engine_startpage",  url: "https://www.startpage.com/do/search?q={q}", interceptedId: null },
   mojeek:     { id: "mojeek",     nameKey: "engine_mojeek",     url: "https://www.mojeek.com/search?q={q}",       interceptedId: null },
   swisscows:  { id: "swisscows",  nameKey: "engine_swisscows",  url: "https://swisscows.com/web?query={q}",       interceptedId: null },
+  ibou:       { id: "ibou",       nameKey: "engine_ibou",       url: "https://www.ibou.com/recherche?q={q}",      interceptedId: null },
   // Kagi is paid: searches only work while the user is signed in to Kagi in Safari.
   kagi:       { id: "kagi",       nameKey: "engine_kagi",       url: "https://kagi.com/search?q={q}",             interceptedId: null },
   google:     { id: "google",     nameKey: "engine_google",     url: "https://www.google.com/search?q={q}",       interceptedId: "google" },
